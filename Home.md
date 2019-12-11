@@ -4,3 +4,8 @@ The Worldwide Asset eXchange™ (WAX) is a purpose-built blockchain and protocol
 `Build a dApp`
 Deploy an EOS dApp
 Guides
+
+
+NPM
+Copy
+`npm install @waxio/waxjs`
