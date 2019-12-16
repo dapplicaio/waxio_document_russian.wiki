@@ -30,3 +30,4 @@ http://account.wax.io
 ## Что дальше?
 ***
 [**Блокчейн среды**](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%91%D0%BB%D0%BE%D0%BA%D1%87%D0%B5%D0%B9%D0%BD-%D1%81%D1%80%D0%B5%D0%B4%D1%8B)
+***
