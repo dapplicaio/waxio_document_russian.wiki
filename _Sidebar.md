@@ -7,3 +7,5 @@
 
 **[Pуководство по быстрому запуску Docker](https://github.com/dapplicaio/waxio_document_russian/wiki/P%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE-%D0%B1%D1%8B%D1%81%D1%82%D1%80%D0%BE%D0%BC%D1%83-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D1%83-Docker)**
 * [Запуск WAX контейнера](https://github.com/dapplicaio/waxio_document_russian/wiki/%D0%97%D0%B0%D0%BF%D1%83%D1%81%D0%BA-WAX-%D0%BA%D0%BE%D0%BD%D1%82%D0%B5%D0%B9%D0%BD%D0%B5%D1%80%D0%B0)
+* Команды запуска
+* Управление контейнерами
