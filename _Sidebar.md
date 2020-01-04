@@ -68,7 +68,12 @@
 **Рикардианские статьи**
 
 ### 1.4. Справочник по API
+**dfuse для децентрализованных приложений WAX**
+* пример dfuse
 
+**[WAX RPC API](https://github.com/dapplicaio/waxio_document_russian/wiki/WAX-RPC-API)**
+
+**[WAX CDT API](https://github.com/dapplicaio/waxio_document_russian/wiki/WAX-CDT-API)**
 
 
 
