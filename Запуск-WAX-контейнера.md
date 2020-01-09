@@ -17,7 +17,7 @@
 
 `docker run -it --name waxdev -v c:\wax:/wax waxteam/dev bash`
 
-`docker run -it --name waxcdt -v /c/wax:/wax waxteam/cdt bash`
+`docker run -it --name waxcdt -v c:\wax:/wax waxteam/cdt bash`
 
 Введение в консоль что-то похожее на:
 
